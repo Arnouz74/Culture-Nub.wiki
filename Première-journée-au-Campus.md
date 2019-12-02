@@ -23,3 +23,6 @@ police
 * up down : scrowl page
 * f1 : aide
 
+## commande CMD:
+cd.. : fichier précédent
+
